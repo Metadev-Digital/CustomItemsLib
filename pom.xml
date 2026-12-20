@@ -15,7 +15,7 @@
         <java.version>25</java.version>
         <maven.compiler.source>25</maven.compiler.source>
         <maven.compiler.target>25</maven.compiler.target>
-        <maven.compiler.compilerVersion>21</maven.compiler.compilerVersion>
+        <maven.compiler.compilerVersion>25</maven.compiler.compilerVersion>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
@@ -229,11 +229,11 @@
             <version>3.22.0</version>
         </dependency>
 
-        <!-- Maven (used for Sem Ver comparison -->
+        <!-- Maven (used for Sem Ver comparison) - NEEDS UPDATED OFF RC-5 WHEN RELEASED -->
         <dependency>
             <groupId>org.apache.maven</groupId>
             <artifactId>maven-artifact</artifactId>
-            <version>3.10.3</version>
+            <version>4.0.0-rc-5</version>
         </dependency>
 
     </dependencies>
