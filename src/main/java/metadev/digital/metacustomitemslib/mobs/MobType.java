@@ -14,6 +14,23 @@ public enum MobType {
 	// https://mineskin.org/
 	// http://heads.freshcoal.com/index.php
 
+
+	// ******************************************************************
+	// Minecraft 26.4
+	// ******************************************************************
+
+	Frostbite("Frostbite", "c25315a6-c857-4b63-8e88-5b2e0d7dfcc3", "Frostbite", "ewogICJ0aW1lc3RhbXAiIDogMTc5NzcyOTA2MjA1MSwKICAicHJvZmlsZUlkIiA6ICJhZmEyM2ZkNGI3ODY0N2ZjOWMxY2FhMGI3YmFjMDgzOCIsCiAgInByb2ZpbGVOYW1lIiA6ICJaZXRocnVzVFYiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2FkNDQzMTc0YTg4NzBlZWViYjk3ZDU2ZDE5ZGIyOGU2ZTY5ODZkNmFjZTNkYjYwY2ViMzkwNjFkYjU5OWQ0MiIKICAgIH0KICB9Cn0=",
+			"Me3fi6PhSQX0D0qZIeihqiJiSpUqyqXKKzpAEhx2v5lJEIh6RUZnxnRn/HPAIv9eCrFdzEKfZpumVdwu/5lfepc0MUmkObnPBxsPBPfPA2XKEGpdwEfAbJQ7/R6wWVF4VnfkVxVTCbTjYCHY8kjx94SxFznOL/jZldYUMG74kHWRkUHT9A7ovS7rzkcyc4ItDm3Y4QOXbPRy5sa8Gw/luFAITy2FJhjsfgELAw/4gK1yWtzJH+Klb5e994k+MQRBLTdk+0oFYgP8e7uG9XUS2+aPRCFRcdCr0dVGKHLfdDIIfKW9+/ULtOAhqY/tLObbceMrgi7xYeWR7W/YGwuim+Re0eKr3++Wn3fooo6Fq0HpL1RlxR2eO5MpeT2X8lLWDtz3QmQFoC0yMgzl+sGkvX6e+wfINY1jW2GqFcABQhk1Ys6tefiNyeJDM65ly7aWMaRRa3KOsWw1g+nfd2AY7pa+y5vjSGQyn+x0fd7RO1wR+fiVtUN8wW7uUQgxJffYkgvGNTegzSH9SISHJzbRhHKsz5MHb3nxZZqKUPn/W/z2hJ6267YyDo9MWgA7ygLoPxtaEeMW1/BwcHVxWCrGjRT0Q1cGCGQ7r7EoHC4Sw5stiZ/10RVuMwH0ySmvNNL9wVSssXy5PlEMyRDAGW2m++krSCOw8/HmXHFslFegybc=",
+			"https://textures.minecraft.net/texture/7ad443174a8870eeebb97d56d19db28e6e6986d6ace3db60ceb39061db599d42"),
+
+	// ******************************************************************
+	// Minecraft 26.2
+	// ******************************************************************
+
+	SulfurCube("SulfurCube", "110c1885-4230-47fa-bbf6-9ba5366c8b31", "Sulfur Cube", "ewogICJ0aW1lc3RhbXAiIDogMTc3NDI2NTA5ODQ0MywKICAicHJvZmlsZUlkIiA6ICIxYjk1M2UzODUwZTI0NjIwYWMyYzg1Yzc2ZDQxZGNmYSIsCiAgInByb2ZpbGVOYW1lIiA6ICJDYXJib25Xcml0ZXIiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjhlNmFiYzdiZWNmNjg3YzU3OGUxODc1Y2IzNDc5OGU1ZGQ4NDZjMjExOWY5NjI2MDg0ZDc5NzlhOTkzOTBjNCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+			"LiqYFMZrwM3ZJuxlBjP4Szql2xy/29d8NlxbqUsmrwi0trQGg/SJuneG0dUtpvmFlt1mxCRcEo9AG+YxZo93fMEENKZHBV61e11g4FLIG2tZ89DkGDQ8bvKkxjesmfSE4wrKurbVVJ1dJL9wCbsaMwBCsux11KWMD06bP+47CH6U566BFaPKdTvZ72AzSTmRLlDJRT1OT0tKJcgprl/IQ87iBqQGqk2s9n3eIBhcptOeM5BI/3rjgStRrSrU+vKOt5idAAn41QwcX2ySykhnAi1ZaX2F1d5qgcIm5q65HQyyPMjaMFsdZaiiYP6MxUZ6pHJ4KW5QcUFKjTYKz+PbeMOYIobn9MULn5wJieycay+kNZ8rZi7WYUZC8+99jHm78cPPYnGKLfmJsS3I0Xm2SxqGRBCWfmpOGjtWX9roICXblUDRpgo/o99iU9mkfwvXCtIiDaoJaGwjKMKT/qf7zvj9iFnD0+NVteXACXtttsu/1ovqJ3vBy5uFwTL915ncAAZO5gxQWOOAZ+DXaYtHG7GLiBtLjjdA8XmbMTVwxdYLgqE/7/s7+DGz/AHt+OBBrz0tNe+hJc12S7QdHE+qXt7cQlHQ4XpwyWP7dOpKwVoLpJz9F8J/GV2TUx1M7g1l7FuPstYkk05C3Jf9ux4dxWSkB8OgjLP6idGzdCG+KhE=",
+			"https://textures.minecraft.net/texture/b8e6abc7becf687c578e1875cb34798e5dd846c2119f9626084d7979a99390c4"),
+
 	// ******************************************************************
 	// Minecraft 1.21
 	// ******************************************************************
@@ -713,6 +730,16 @@ public enum MobType {
 
 	public boolean matches(Entity entity) {
 		// TODO: Evaluate if we even need to bother supporting old versions of minecraft on new versions of plugin
+		if(Server.isAfterProvidedVersion("26.4.0")) {
+			if ( this == Frostbite )
+				return entity instanceof org.bukkit.entity.Frostbite;
+		}
+
+		if(Server.isAfterProvidedVersion("26.2.0")) {
+			if ( this == SulfurCube )
+				return entity instanceof org.bukkit.entity.SulfurCube;
+		}
+
 		if(Server.isMC121OrNewer()) {
 
             if ( this == CamelHusk )
