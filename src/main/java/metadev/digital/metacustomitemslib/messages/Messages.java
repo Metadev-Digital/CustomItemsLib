@@ -426,11 +426,9 @@ public class Messages {
 				}
 			}, delay);
 		} else {
-			if( Server.isMC119OrNewer()){
+			if( Server.isAfterProvidedVersion("1.9.0")){
 				player.sendTitle("", message,10,100,10);
 			}
-			else if (Server.isMC115OrNewer())
-				player.sendTitle("", message);
 			else
 				player.sendMessage(message);
 
@@ -452,10 +450,7 @@ public class Messages {
 			else if(actionBarHelper.isTitleManagerActive()) TitleManagerCompat.setActionBar(player, message);
 			else {
 				if (!Core.getPlayerSettingsManager().getPlayerSettings(player).isMuted())
-					if (Server.isMC115OrNewer())
-						player.sendTitle("", message);
-					else
-						player.sendMessage(message);
+					player.sendMessage(message);
 			}
 		}
 	}
